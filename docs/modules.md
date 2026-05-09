@@ -1,6 +1,6 @@
 # Module Reference
 
-DD HRMS includes **56 modules** organized into **11 categories**. Module availability depends on the subscription plan.
+Tankar HRMS includes **56 modules** organized into **11 categories**. Module availability depends on the subscription plan.
 
 **Plan Legend:**
 - S = Starter (INR 199/user/month)

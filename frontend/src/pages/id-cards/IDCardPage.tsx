@@ -36,7 +36,7 @@ const TEMPLATES: CardTemplate[] = [
   { _id: 'minimal-white', name: 'Minimal White', orientation: 'portrait', bgClass: 'bg-white border-2 border-slate-200', printColor: '#ffffff' },
 ];
 
-const COMPANY_NAME = 'DD HRMS';
+const COMPANY_NAME = 'Tankar HRMS';
 
 function fmtMonthYear(d: Date | string | undefined): string {
   if (!d) return '—';

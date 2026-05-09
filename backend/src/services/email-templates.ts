@@ -8,23 +8,23 @@
 import { sendMail } from './email.service.js';
 import { env } from '../config/env.js';
 
-const BASE_URL = env.CORS_ORIGIN ?? 'https://ddhrms.com';
+const BASE_URL = env.CORS_ORIGIN ?? 'https://tankarhrms.com';
 
 /** Minimal HTML shell shared by every email */
 function wrap(bodyHtml: string): string {
   return `<!DOCTYPE html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DD HRMS</title></head>
+<title>Tankar HRMS</title></head>
 <body style="margin:0;padding:0;background:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:#18181b">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f5;padding:32px 16px">
     <tr><td align="center">
       <table role="presentation" width="560" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,0.04);overflow:hidden">
         <tr><td style="padding:24px 32px;border-bottom:1px solid #e4e4e7">
-          <strong style="font-size:18px;letter-spacing:-0.02em">DD HRMS</strong>
+          <strong style="font-size:18px;letter-spacing:-0.02em">Tankar HRMS</strong>
         </td></tr>
         <tr><td style="padding:32px">${bodyHtml}</td></tr>
         <tr><td style="padding:16px 32px;background:#fafafa;border-top:1px solid #e4e4e7;font-size:12px;color:#71717a">
-          Sent by DD HRMS · <a href="${BASE_URL}" style="color:#4f46e5;text-decoration:none">${BASE_URL}</a>
+          Sent by Tankar HRMS · <a href="${BASE_URL}" style="color:#4f46e5;text-decoration:none">${BASE_URL}</a>
         </td></tr>
       </table>
     </td></tr>
@@ -36,26 +36,26 @@ function wrap(bodyHtml: string): string {
 
 export async function sendWelcomeEmail(to: string, firstName: string, tenantSlug: string): Promise<void> {
   const html = wrap(`
-    <h2 style="margin:0 0 16px;font-size:22px">Welcome to DD HRMS, ${firstName}!</h2>
+    <h2 style="margin:0 0 16px;font-size:22px">Welcome to Tankar HRMS, ${firstName}!</h2>
     <p>Your workspace <strong>${tenantSlug}</strong> is being set up. Our team will email login details within 24 hours.</p>
     <p style="margin-top:24px">
       <a href="${BASE_URL}/login" style="display:inline-block;background:#18181b;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none">Go to sign in</a>
     </p>
-    <p style="color:#71717a;margin-top:24px;font-size:14px">Need help? Reply to this email or contact support@ddhrms.com</p>
+    <p style="color:#71717a;margin-top:24px;font-size:14px">Need help? Reply to this email or contact support@tankarhrms.com</p>
   `);
-  await sendMail({ to, subject: 'Welcome to DD HRMS', html });
+  await sendMail({ to, subject: 'Welcome to Tankar HRMS', html });
 }
 
 export async function sendTrialExpiringEmail(to: string, firstName: string, daysLeft: number): Promise<void> {
   const html = wrap(`
     <h2 style="margin:0 0 16px;font-size:22px">Your trial ends in ${daysLeft} days</h2>
     <p>Hi ${firstName},</p>
-    <p>Your DD HRMS trial expires in ${daysLeft} days. Upgrade now to keep your data and avoid interruption.</p>
+    <p>Your Tankar HRMS trial expires in ${daysLeft} days. Upgrade now to keep your data and avoid interruption.</p>
     <p style="margin-top:24px">
       <a href="${BASE_URL}/billing/plans" style="display:inline-block;background:#4f46e5;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none">Choose a plan</a>
     </p>
   `);
-  await sendMail({ to, subject: `Your DD HRMS trial ends in ${daysLeft} days`, html });
+  await sendMail({ to, subject: `Your Tankar HRMS trial ends in ${daysLeft} days`, html });
 }
 
 export async function sendPaymentFailedEmail(to: string, firstName: string, amount: number): Promise<void> {
@@ -91,7 +91,7 @@ export async function sendPasswordResetEmail(to: string, resetLink: string): Pro
     </p>
     <p style="color:#71717a;margin-top:24px;font-size:14px">If you didn't request this, you can safely ignore this email.</p>
   `);
-  await sendMail({ to, subject: 'Reset your DD HRMS password', html });
+  await sendMail({ to, subject: 'Reset your Tankar HRMS password', html });
 }
 
 export async function sendTicketUpdateEmail(to: string, ticketNumber: string, subject: string, agentReply: string): Promise<void> {
@@ -113,7 +113,7 @@ export async function sendAnnouncementEmail(to: string, title: string, bodyHtml:
     <h2 style="margin:0 0 16px;font-size:22px">${title}</h2>
     <div style="font-size:15px;line-height:1.6">${bodyHtml}</div>
     <p style="color:#71717a;margin-top:24px;font-size:12px">
-      You're receiving this because you're an admin on a DD HRMS workspace.
+      You're receiving this because you're an admin on a Tankar HRMS workspace.
     </p>
   `);
   await sendMail({ to, subject: title, html });

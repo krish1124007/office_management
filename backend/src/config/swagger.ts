@@ -6,14 +6,14 @@ const options: swaggerJsdoc.Options = {
   definition: {
     openapi: '3.0.3',
     info: {
-      title: 'DD HRMS API',
+      title: 'Tankar HRMS API',
       version: '1.0.0',
       description:
-        'Complete REST API for the DD HRMS multi-tenant SaaS platform. ' +
+        'Complete REST API for the Tankar HRMS multi-tenant SaaS platform. ' +
         'Covers HR, CRM, Accounting, Field Sales, AI, and more. ' +
         'Every tenant is isolated via `tenantId` on every document. ' +
         'Authentication is JWT-based; include the token in the `Authorization: Bearer <token>` header.',
-      contact: { name: 'DD HRMS Team', email: 'api@ddhrms.com' },
+      contact: { name: 'Tankar HRMS Team', email: 'api@tankarhrms.com' },
       license: { name: 'Proprietary' },
     },
     servers: [{ url: '/api/v1', description: 'API v1' }],

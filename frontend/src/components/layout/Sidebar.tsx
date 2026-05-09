@@ -158,12 +158,12 @@ export function Sidebar({
           <Link to="/dashboard" className="flex items-center gap-2 overflow-hidden">
             <img
               src="/logo.png"
-              alt="DD HRMS"
+              alt="Tankar HRMS"
               className="size-9 shrink-0 rounded-lg object-cover"
             />
             {!collapsed && (
               <span className="whitespace-nowrap text-sm font-semibold tracking-tight">
-                DD HRMS
+                Tankar HRMS
               </span>
             )}
           </Link>

@@ -45,12 +45,12 @@ export default function LoginPage(): ReactElement {
       <div className="mb-8 flex flex-col items-center text-center">
         <img
           src="/logo.png"
-          alt="DD HRMS"
+          alt="Tankar HRMS"
           className="mb-4 size-16 rounded-2xl shadow-lg ring-1 ring-border"
         />
         <h1 className="text-3xl font-bold tracking-tight">Welcome back</h1>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          Sign in to continue to <span className="font-medium text-foreground">DD HRMS</span>
+          Sign in to continue to <span className="font-medium text-foreground">Tankar HRMS</span>
         </p>
       </div>
 

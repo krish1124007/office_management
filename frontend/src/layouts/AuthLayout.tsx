@@ -48,10 +48,10 @@ export function AuthLayout(): ReactElement {
           <div className="flex items-center gap-3">
             <img
               src="/logo.png"
-              alt="DD HRMS"
+              alt="Tankar HRMS"
               className="size-10 rounded-xl ring-1 ring-white/20"
             />
-            <div className="text-base font-semibold tracking-tight">DD HRMS</div>
+            <div className="text-base font-semibold tracking-tight">Tankar HRMS</div>
           </div>
 
           {/* Headline + bullets */}
@@ -62,7 +62,7 @@ export function AuthLayout(): ReactElement {
               </h2>
               <p className="mt-3 max-w-md text-base text-primary-foreground/85">
                 Hiring to retirement, attendance to payroll — every HR workflow
-                for Dharmesh Deshani Group of Companies, in one platform.
+                for Tankar Group of Companies, in one platform.
               </p>
             </div>
 
@@ -83,7 +83,7 @@ export function AuthLayout(): ReactElement {
 
           {/* Footnote */}
           <p className="text-xs text-primary-foreground/60">
-            © {new Date().getFullYear()} Dharmesh Deshani Group of Companies. All rights reserved.
+            © {new Date().getFullYear()} Tankar Group of Companies. All rights reserved.
           </p>
         </div>
       </div>
